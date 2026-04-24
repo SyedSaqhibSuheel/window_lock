@@ -1,0 +1,12 @@
+#pragma once
+
+// Replace these GUIDs before real deployment.
+// They are scaffold ids for the prototype only.
+
+// {7F0469F0-AB6F-4CE3-8C2F-7A5F5D36B901}
+DEFINE_GUID(CLSID_SecureLoginProvider,
+0x7f0469f0, 0xab6f, 0x4ce3, 0x8c, 0x2f, 0x7a, 0x5f, 0x5d, 0x36, 0xb9, 0x01);
+
+// {AFD4A934-4C14-4B57-BBE6-B1D0D7CF2A1D}
+DEFINE_GUID(CLSID_SecureLoginCredential,
+0xafd4a934, 0x4c14, 0x4b57, 0xbb, 0xe6, 0xb1, 0xd0, 0xd7, 0xcf, 0x2a, 0x1d);

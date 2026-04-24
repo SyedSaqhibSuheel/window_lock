@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Secure Login Phone Key</string>
+    <string name="title_main">Phone Approval Console</string>
+    <string name="subtitle_main">Use this app to approve or deny pending login challenges.</string>
+    <string name="hint_base_url">Backend URL</string>
+    <string name="hint_phone_device_id">Phone Device ID</string>
+    <string name="action_save">Save</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_deny">Deny</string>
+</resources>

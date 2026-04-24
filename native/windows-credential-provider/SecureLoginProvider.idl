@@ -1,0 +1,10 @@
+import "unknwn.idl";
+import "oaidl.idl";
+
+[
+    uuid(7F0469F0-AB6F-4CE3-8C2F-7A5F5D36B901),
+    version(1.0)
+]
+library SecureLoginProviderLib
+{
+};

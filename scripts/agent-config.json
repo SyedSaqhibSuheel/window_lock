@@ -1,0 +1,11 @@
+﻿{
+    "baseUrl":  "http://localhost:8080",
+    "employeeId":  "emp_2ff7b230",
+    "laptopDeviceId":  "dev_a649c9a2",
+    "phoneDeviceId":  "dev_9af0a359",
+    "employeeName":  "Aisha Rao",
+    "laptopName":  "Aisha Windows Laptop",
+    "phoneName":  "Aisha Phone",
+    "lastHandledStatus":  "LOCK_REQUESTED",
+    "createdAt":  "2026-04-23T13:29:18.1902888+05:30"
+}

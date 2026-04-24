@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Secure Login Control</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+    <div>
+        <p class="eyebrow">Enterprise Secure Login</p>
+        <h1>Control Plane</h1>
+    </div>
+    <button id="refresh" class="icon-button" title="Refresh">Refresh</button>
+</header>
+
+<main>
+    <section class="band summary-grid" id="summary"></section>
+
+    <section class="workspace">
+        <div class="panel">
+            <div class="panel-heading">
+                <h2>Employees</h2>
+            </div>
+            <form id="employee-form" class="compact-form">
+                <input name="displayName" placeholder="Display name" required>
+                <input name="email" type="email" placeholder="email@company.com" required>
+                <button type="submit">Create</button>
+            </form>
+            <div id="employees" class="list"></div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-heading">
+                <h2>Devices</h2>
+            </div>
+            <form id="device-form" class="compact-form">
+                <select name="employeeId" required></select>
+                <select name="type" required>
+                    <option value="LAPTOP">Laptop</option>
+                    <option value="PHONE">Phone</option>
+                </select>
+                <input name="name" placeholder="Device name" required>
+                <input name="publicKey" placeholder="Public key / cert fingerprint" required>
+                <button type="submit">Enroll</button>
+            </form>
+            <div id="devices" class="list"></div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-heading">
+                <h2>Login Challenge</h2>
+            </div>
+            <form id="challenge-form" class="compact-form">
+                <select name="employeeId" required></select>
+                <select name="laptopDeviceId" required></select>
+                <select name="phoneDeviceId" required></select>
+                <button type="submit">Request</button>
+            </form>
+            <div id="challenges" class="list"></div>
+        </div>
+
+        <div class="panel audit-panel">
+            <div class="panel-heading">
+                <h2>Audit</h2>
+            </div>
+            <div id="audit" class="audit-list"></div>
+        </div>
+    </section>
+</main>
+
+<div id="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
